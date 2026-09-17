@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '@fontsource/bangers';
+
+@layer base {
+    body {
+        background-image: radial-gradient(#10b981 2px, transparent 2px); /* Verde esmeralda claro */
+        background-size: 30px 30px;
+        background-color: #f3f4f6; /* Fondo gris muy claro */
+    }
+    .dark body {
+        background-image: radial-gradient(#064e3b 2px, transparent 2px); /* Verde muy oscuro */
+        background-size: 30px 30px;
+        background-color: #111827; /* Fondo gris casi negro */
+    }
+}
