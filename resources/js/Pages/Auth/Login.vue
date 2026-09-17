@@ -31,9 +31,13 @@ const submit = () => {
 
 <template>
     <GuestLayout>
-        <Head title="Log in" />
+        <Head title="Iniciar Sesión" />
 
-        <div v-if="status" class="mb-4 text-sm font-medium text-green-600">
+        <h2 class="mb-6 text-center font-bangers text-3xl uppercase tracking-wide text-gray-900 drop-shadow-sm dark:text-gray-100">
+            Iniciar Sesión
+        </h2>
+
+        <div v-if="status" class="mb-4 text-sm font-medium text-hulk-600 dark:text-hulk-400">
             {{ status }}
         </div>
 
@@ -55,7 +59,7 @@ const submit = () => {
             </div>
 
             <div class="mt-4">
-                <InputLabel for="password" value="Password" />
+                <InputLabel for="password" value="Contraseña" />
 
                 <TextInput
                     id="password"
@@ -73,7 +77,7 @@ const submit = () => {
                 <label class="flex items-center">
                     <Checkbox name="remember" v-model:checked="form.remember" />
                     <span class="ms-2 text-sm text-gray-600 dark:text-gray-400"
-                        >Remember me</span
+                        >Recuérdame</span
                     >
                 </label>
             </div>
@@ -82,9 +86,9 @@ const submit = () => {
                 <Link
                     v-if="canResetPassword"
                     :href="route('password.request')"
-                    class="rounded-md text-sm text-gray-600 underline hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:text-gray-400 dark:hover:text-gray-100 dark:focus:ring-offset-gray-800"
+                    class="rounded-md text-sm text-gray-600 underline hover:text-hulk-600 focus:outline-none focus:ring-2 focus:ring-hulk-500 focus:ring-offset-2 dark:text-gray-400 dark:hover:text-hulk-400 dark:focus:ring-offset-gray-800"
                 >
-                    Forgot your password?
+                    ¿Olvidaste tu contraseña?
                 </Link>
 
                 <PrimaryButton
@@ -92,7 +96,7 @@ const submit = () => {
                     :class="{ 'opacity-25': form.processing }"
                     :disabled="form.processing"
                 >
-                    Log in
+                    Iniciar Sesión
                 </PrimaryButton>
             </div>
         </form>

@@ -27,7 +27,11 @@ const submit = () => {
 
 <template>
     <GuestLayout>
-        <Head title="Register" />
+        <Head title="Registro" />
+
+        <h2 class="mb-6 text-center font-bangers text-3xl uppercase tracking-wide text-gray-900 drop-shadow-sm dark:text-gray-100">
+            Crear Cuenta
+        </h2>
 
         <form @submit.prevent="submit">
             <!-- Enlace de Invitación Activo -->
@@ -38,7 +42,7 @@ const submit = () => {
             </div>
 
             <div>
-                <InputLabel for="name" value="Name" />
+                <InputLabel for="name" value="Nombre" />
 
                 <TextInput
                     id="name"
@@ -69,7 +73,7 @@ const submit = () => {
             </div>
 
             <div class="mt-4">
-                <InputLabel for="password" value="Password" />
+                <InputLabel for="password" value="Contraseña" />
 
                 <TextInput
                     id="password"
@@ -86,7 +90,7 @@ const submit = () => {
             <div class="mt-4">
                 <InputLabel
                     for="password_confirmation"
-                    value="Confirm Password"
+                    value="Confirmar Contraseña"
                 />
 
                 <TextInput
@@ -107,9 +111,9 @@ const submit = () => {
             <div class="mt-4 flex items-center justify-end">
                 <Link
                     :href="route('login')"
-                    class="rounded-md text-sm text-gray-600 underline hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:text-gray-400 dark:hover:text-gray-100 dark:focus:ring-offset-gray-800"
+                    class="rounded-md text-sm text-gray-600 underline hover:text-hulk-600 focus:outline-none focus:ring-2 focus:ring-hulk-500 focus:ring-offset-2 dark:text-gray-400 dark:hover:text-hulk-400 dark:focus:ring-offset-gray-800"
                 >
-                    Already registered?
+                    ¿Ya tienes cuenta?
                 </Link>
 
                 <PrimaryButton
@@ -117,7 +121,7 @@ const submit = () => {
                     :class="{ 'opacity-25': form.processing }"
                     :disabled="form.processing"
                 >
-                    Register
+                    Registrarse
                 </PrimaryButton>
             </div>
         </form>
